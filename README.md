@@ -1,11 +1,14 @@
-# 👋 Hi, I’m Tejasvi Sinha
+# 👋 Hey, I’m Tejasvi Sinha
 
 > Full-Stack Developer | AI Enthusiast | Always Automating ⚡🪐
 
 ---
 
 ## 🔭 About Me
-I am a developer who always enjoy being in the learning mode and exploring new technologies.You will never find me saying I know that thing 100% but will always find me working on it with 100% efforts! 
+I’m a developer who’s always in **learning mode**, exploring new technologies and building real-world solutions.  
+You’ll rarely hear me say “I know it 100%”—but you’ll always see me giving **100% effort** to learn, build, and innovate! 💪  
+
+I enjoy working on projects that combine **AI, web development, and automation**, and I like to sprinkle a little creativity into every line of code. 🎨💻  
 
 ---
 
@@ -47,23 +50,19 @@ I am a developer who always enjoy being in the learning mode and exploring new t
 
 ---
 
-## 💻 Selected Projects (Private)
+## 💻 Featured Projects (Private)
 - **Myopique** – Quantum AI detecting myopia from retinal scans 👁️🔮  
 - **Summit** – Social blogging platform with chat, follows, and posts 💬✨  
 - **Swipzy** – Inventory management app that makes tracking fun 📦💨  
 
-*(Projects are private, but reach out to discuss/demo!)*
+*(Projects are private, but reach out for demos!)*
 
 ---
 
-## 📊 GitHub Stats
-![Tejasvi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=tejasvisinha&show_icons=true&hide_border=true&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tejasvisinha&layout=compact&hide_border=true&theme=radical)
-
+---
 
 ## 📫 Contact Me
-- [LinkedIn](#https://www.linkedin.com/in/tejasvi-sinha)  
-- [Email](mailto:tejasvi.sinha12@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/tejasvi-sinha) | [Email](mailto:tejasvi.sinha12@gmail.com)
 
-
+> “In a world full of algorithms,be an exception!” 😎
